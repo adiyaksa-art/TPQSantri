@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary: Islamic deep green -->
+    <color name="colorPrimary">#1B5E20</color>
+    <color name="colorPrimaryDark">#003300</color>
+    <color name="colorPrimaryLight">#4CAF50</color>
+    <color name="colorPrimaryContainer">#E8F5E9</color>
+
+    <!-- Accent: warm gold -->
+    <color name="colorAccent">#F9A825</color>
+    <color name="colorAccentLight">#FFF8E1</color>
+
+    <!-- Backgrounds -->
+    <color name="colorBackground">#F4F7F5</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorSurfaceVariant">#F1F8E9</color>
+
+    <!-- Text -->
+    <color name="colorTextPrimary">#1A2E1A</color>
+    <color name="colorTextSecondary">#5D7A5D</color>
+    <color name="colorTextHint">#A5B7A5</color>
+
+    <!-- Card colors for dashboard stats -->
+    <color name="colorCardSantri">#E8F5E9</color>
+    <color name="colorCardKelas">#E3F2FD</color>
+    <color name="colorCardPengajar">#FFF8E1</color>
+    <color name="colorCardHafalan">#F3E5F5</color>
+
+    <color name="colorCardSantriIcon">#2E7D32</color>
+    <color name="colorCardKelasIcon">#1565C0</color>
+    <color name="colorCardPengajarIcon">#E65100</color>
+    <color name="colorCardHafalanIcon">#6A1B9A</color>
+
+    <!-- Divider & border -->
+    <color name="colorDivider">#E0EAE0</color>
+    <color name="colorBorder">#C8DFC8</color>
+
+    <!-- Status colors -->
+    <color name="colorSuccess">#2E7D32</color>
+    <color name="colorError">#C62828</color>
+    <color name="colorWarning">#F57F17</color>
+
+    <!-- Ripple / overlay -->
+    <color name="colorRipple">#1A1B5E20</color>
+    <color name="colorOverlay">#0D000000</color>
+
+    <!-- Shadow for cards -->
+    <color name="colorShadow">#1A000000</color>
+</resources>
